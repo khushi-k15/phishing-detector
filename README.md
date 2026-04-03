@@ -1,21 +1,29 @@
-# 🚨 AI Phishing Detection System
+# 🚨 Cybersecurity & Social Engineering: AI-Based Phishing Detection System
 
 ## 📌 Problem Statement
 
-Generative AI has made phishing attacks more sophisticated and scalable, reducing the effectiveness of traditional cybersecurity systems.
-
-## 🎯 Objective
-
-To build a machine learning-based system that detects phishing messages and classifies them as **safe or malicious**.
+The democratization of Generative AI tools has significantly lowered the technical barrier for cybercriminals to launch sophisticated, automated phishing campaigns and high-fidelity deepfake attacks, outstripping the defensive capabilities of traditional cybersecurity protocols.
 
 ---
 
-## ⚙️ Tech Stack
+## 🎯 Objective
+
+To develop a machine learning-based system that detects phishing messages and classifies them as **safe or malicious**, serving as a foundational defense mechanism against cyber threats.
+
+---
+
+## ⚙️ Approach
+
+This project focuses on **text-based phishing detection** using machine learning techniques. While the broader problem includes AI-generated threats and deepfakes, this implementation addresses phishing detection as a critical first step.
+
+---
+
+## 🛠️ Tech Stack
 
 * Python
 * Scikit-learn
 * TF-IDF Vectorization
-* Naive Bayes
+* Naive Bayes Classifier
 * Streamlit
 
 ---
@@ -24,16 +32,17 @@ To build a machine learning-based system that detects phishing messages and clas
 
 * Accuracy: **97.31%**
 * Phishing Recall: **80%**
+* Dataset: SMS Spam Collection Dataset
 
 ---
 
 ## 🚀 Features
 
-* Detect phishing messages
-* Confidence score
-* Risk level classification
-* Keyword-based explanation
-* Interactive UI
+* Phishing vs Safe message classification
+* Confidence score for predictions
+* Risk level categorization (Low / Medium / High)
+* Keyword-based explanation system
+* Interactive web interface using Streamlit
 
 ---
 
@@ -54,18 +63,20 @@ app.py
 model.py
 spam.csv
 requirements.txt
+README.md
 ```
 
 ---
 
 ## 🔮 Future Scope
 
-* Detect AI-generated phishing using LLMs
-* Deepfake detection
-* Real-time monitoring system
+* Detection of AI-generated phishing using Large Language Models (LLMs)
+* Integration of deepfake detection systems
+* Real-time cybersecurity monitoring
+* Advanced models (e.g., BERT, Transformers)
 
 ---
 
 ## 💡 Conclusion
 
-This project demonstrates a foundational ML-based approach to phishing detection, which can be extended to tackle advanced AI-driven cyber threats.
+This project provides a practical machine learning-based solution for phishing detection, contributing to cybersecurity efforts in mitigating modern AI-driven threats. It serves as a scalable foundation for handling more advanced attack vectors such as generative AI-based phishing and deepfakes.
